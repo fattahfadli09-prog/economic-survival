@@ -1,0 +1,2 @@
+# economic-survival
+responsibility
